@@ -105,6 +105,7 @@ private リポジトリの Actions は月2,000分まで無料で、yosage-inc �
 | `templates/` | 各サイトに置く caller のコピー元 |
 | `docs/qa-policy.md` | QA標準書(出典つき・なぜこの構成か) |
 | `docs/test-quality-standard.md` | **テストの質の基準**(全事業共通の単一ソース。4つの柱・兆候チェック・ダブルの使い分け・変異プローブ。2026-10-19) |
+| `docs/debugging-standard.md` | **不具合の切り分けの基準**(全事業共通の単一ソース。直す前に再現・境目ごとに入出力を見て壊れた段を特定・仮説も変更も1つずつ・止まりどころ・当社で起きた原因の型。2026-12-16) |
 | `docs/qa-profile-standard.md` | **QAプロファイル基準**(SaaS・モバイル共通。レベル×フェーズ×特性で「必要最低限」のメニューを決める過剰品質ガード・昇格降格・本番保護。2026-10-20) |
 | `scripts/qa-menu.mjs` / `qa-menu.test.mjs` | メニュー生成器(基盤ごとの `qa-menu.json` を読み、その回の検査項目と時間上限を出す。`npm test` に自己テスト) |
 | `scripts/qa-metrics.mjs` / `qa-metrics.test.mjs` | QA 台帳の指標集計(欠陥検出率・変更失敗率・不安定率・項目ごとの所要と検出。四半期の見直し用) |
